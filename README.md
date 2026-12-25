@@ -2,6 +2,8 @@
 
 # Steep MCP
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-steephq-steep-mcp-5e1c8026/badge.svg)](https://www.tensorblock.co/mcp/servers/github-steephq-steep-mcp-5e1c8026)
+
 This repository contains the configuration needed to integrate Steep with
 Claude Code, Cursor, and other MCP-compatible clients. The plugin lets your
 AI agents interact directly with your Steep workspace, querying metrics,
